@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "853568990039",
+    "project_id": "sleep-apnea-d9145",
+    "storage_bucket": "sleep-apnea-d9145.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853568990039:android:b62a4542e2cdcaf5f0ac12",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYAkrG2V_UC98_-odfEurFGLW7ElCLxcw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
